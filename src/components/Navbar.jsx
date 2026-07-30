@@ -1,8 +1,19 @@
 function Navbar() {
   return (
-    <nav>
-      <h1>ResumeFoundry</h1>
-      <p>Build a resume that builds your future.</p>
+    <nav className="navbar">
+      <a href="/" className="brand">
+        Resume<span>Foundry</span>
+      </a>
+
+      <div className="nav-links">
+        <a href="#templates">Templates</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+
+        <button className="nav-button">
+          Build Resume
+        </button>
+      </div>
     </nav>
   )
 }

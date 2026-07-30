@@ -1,18 +1,21 @@
 function Hero() {
   return (
     <section className="hero-section">
-      <div className="hero-content">
-        <p className="eyebrow">PROFESSIONAL RESUME BUILDER</p>
 
-        <h2>
-          Build a resume
-          <span> that gets noticed.</span>
-        </h2>
+      <div className="hero-content">
+
+        <p className="eyebrow">
+          THE MODERN RESUME STUDIO
+        </p>
+
+        <h1>
+          Your career deserves
+          <span> a better first impression.</span>
+        </h1>
 
         <p className="hero-description">
-          Create a professional, modern resume in minutes.
-          Choose a template, add your information, and make
-          your next career move with confidence.
+          Create elegant, professional resumes with beautifully
+          crafted templates designed to make your experience stand out.
         </p>
 
         <div className="hero-actions">
@@ -24,43 +27,67 @@ function Hero() {
             Explore Templates
           </button>
         </div>
-      </div>
 
-      <div className="hero-preview">
-        <div className="resume-paper">
-          <div className="resume-header">
-            <div>
-              <h3>Adity Biswakarma</h3>
-              <p>Software Developer</p>
-            </div>
-          </div>
-
-          <div className="resume-line"></div>
-
-          <div className="resume-section">
-            <h4>PROFILE</h4>
-            <div className="fake-line long"></div>
-            <div className="fake-line"></div>
-            <div className="fake-line medium"></div>
-          </div>
-
-          <div className="resume-section">
-            <h4>SKILLS</h4>
-            <div className="skill-row">
-              <span>React</span>
-              <span>JavaScript</span>
-              <span>Python</span>
-            </div>
-          </div>
-
-          <div className="resume-section">
-            <h4>PROJECTS</h4>
-            <div className="fake-line long"></div>
-            <div className="fake-line"></div>
-            <div className="fake-line medium"></div>
-          </div>
+        <div className="hero-note">
+          No design experience required.
         </div>
+
       </div>
+
+
+      <div className="hero-visual">
+
+        <div className="floating-card">
+
+          <div className="resume-paper">
+
+            <div className="resume-top">
+              <div>
+                <h2>Adity Biswakarma</h2>
+                <p>Software Developer</p>
+              </div>
+
+              <div className="resume-mark">
+                RF
+              </div>
+            </div>
+
+            <div className="paper-divider"></div>
+
+            <div className="paper-section">
+              <h4>PROFILE</h4>
+
+              <div className="paper-line wide"></div>
+              <div className="paper-line"></div>
+              <div className="paper-line medium"></div>
+            </div>
+
+            <div className="paper-section">
+              <h4>EXPERIENCE</h4>
+
+              <div className="paper-line wide"></div>
+              <div className="paper-line"></div>
+              <div className="paper-line"></div>
+            </div>
+
+            <div className="paper-section">
+              <h4>SKILLS</h4>
+
+              <div className="paper-skills">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div className="gold-orb"></div>
+
+      </div>
+
     </section>
   )
 }

@@ -1,21 +1,98 @@
-function Navbar() {
+import "./Navbar.css";
+
+function Navbar({
+  onLogin,
+  onSignup,
+  onCreateResume,
+}) {
   return (
-    <nav className="navbar">
-      <a href="/" className="brand">
-        Resume<span>Foundry</span>
-      </a>
+    <header className="navbar">
 
-      <div className="nav-links">
-        <a href="#templates">Templates</a>
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
+      <div className="navbar-inner">
 
-        <button className="nav-button">
-          Build Resume
+        <button
+          className="brand"
+          onClick={() =>
+            window.scrollTo({
+              top: 0,
+              behavior: "smooth",
+            })
+          }
+        >
+          Resume<span>Foundry</span>
+          <small>®</small>
         </button>
+
+        <nav className="nav-links">
+
+          <button
+            onClick={() =>
+              document
+                .getElementById("templates")
+                ?.scrollIntoView({
+                  behavior: "smooth",
+                })
+            }
+          >
+            Templates
+          </button>
+
+          <button
+            onClick={() =>
+              document
+                .getElementById("features")
+                ?.scrollIntoView({
+                  behavior: "smooth",
+                })
+            }
+          >
+            Features
+          </button>
+
+          <button
+            onClick={() =>
+              document
+                .getElementById("feedback")
+                ?.scrollIntoView({
+                  behavior: "smooth",
+                })
+            }
+          >
+            Community
+          </button>
+
+        </nav>
+
+        <div className="navbar-actions">
+
+          <button
+            className="login-button"
+            onClick={onLogin}
+          >
+            Log in
+          </button>
+
+          <button
+            className="signup-button"
+            onClick={onSignup}
+          >
+            Sign up
+          </button>
+
+          <button
+            className="nav-create-button"
+            onClick={onCreateResume}
+          >
+            Create Resume
+            <span>↗</span>
+          </button>
+
+        </div>
+
       </div>
-    </nav>
-  )
+
+    </header>
+  );
 }
 
-export default Navbar
+export default Navbar;

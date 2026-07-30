@@ -1,0 +1,563 @@
+/* =========================================================
+   RESUMEFONDRY DASHBOARD
+   ========================================================= */
+
+.dashboard-page {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 80% 0%,
+      rgba(183, 155, 99, 0.1),
+      transparent 30%
+    ),
+    #f5f2eb;
+
+  color: #181716;
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.dashboard-navbar {
+  min-height: 78px;
+
+  padding: 0 6%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom:
+    1px solid
+    rgba(24, 23, 22, 0.08);
+
+  background:
+    rgba(245, 242, 235, 0.82);
+
+  backdrop-filter: blur(18px);
+}
+
+.dashboard-brand {
+  border: none;
+
+  background: none;
+
+  color: #181716;
+
+  font-size: 21px;
+  font-weight: 750;
+
+  letter-spacing: -0.9px;
+
+  cursor: pointer;
+}
+
+.dashboard-brand span {
+  color: #9b7d42;
+
+  font-weight: 400;
+}
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.dashboard-avatar {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #b79b63,
+      #8d7346
+    );
+
+  color: white;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  box-shadow:
+    0 5px 15px
+    rgba(145, 115, 65, 0.2);
+}
+
+.dashboard-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-user-info strong {
+  font-size: 11px;
+}
+
+.dashboard-user-info span {
+  margin-top: 2px;
+
+  color: #8b857c;
+
+  font-size: 9px;
+}
+
+.dashboard-logout {
+  margin-left: 12px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #6f6961;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.dashboard-logout:hover {
+  color: #181716;
+}
+
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.dashboard-main {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+
+  padding: 75px 30px 100px;
+}
+
+
+/* =========================================================
+   HEADING
+   ========================================================= */
+
+.dashboard-heading {
+  display: flex;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-bottom: 55px;
+}
+
+.dashboard-heading > div > p:first-child {
+  color: #927b4e;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 14px;
+}
+
+.dashboard-heading h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(46px, 6vw, 72px);
+
+  line-height: 0.95;
+
+  font-weight: 500;
+
+  letter-spacing: -3px;
+}
+
+.dashboard-heading h1 span {
+  color: #a1844b;
+}
+
+.dashboard-description {
+  max-width: 550px;
+
+  margin-top: 20px;
+
+  color: #716c64;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   CREATE BUTTON
+   ========================================================= */
+
+.dashboard-create-button,
+.empty-create-button {
+  border: 1px solid #181716;
+
+  background:
+    linear-gradient(
+      135deg,
+      #181716,
+      #302d29
+    );
+
+  color: white;
+
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 28px
+    rgba(24, 23, 22, 0.13);
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.dashboard-create-button {
+  padding: 14px 19px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  white-space: nowrap;
+}
+
+.dashboard-create-button span {
+  font-size: 19px;
+  font-weight: 300;
+}
+
+.dashboard-create-button:hover,
+.empty-create-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 18px 38px
+    rgba(24, 23, 22, 0.2);
+}
+
+
+/* =========================================================
+   STATS
+   ========================================================= */
+
+.dashboard-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  margin-bottom: 30px;
+
+  border:
+    1px solid
+    rgba(24, 23, 22, 0.08);
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.5);
+
+  overflow: hidden;
+}
+
+.dashboard-stats > div {
+  padding: 22px 25px;
+
+  border-right:
+    1px solid
+    rgba(24, 23, 22, 0.08);
+}
+
+.dashboard-stats > div:last-child {
+  border-right: none;
+}
+
+.dashboard-stats span {
+  display: block;
+
+  color: #8b857b;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+
+  margin-bottom: 8px;
+}
+
+.dashboard-stats strong {
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 27px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.resume-empty-state {
+  min-height: 460px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 80px;
+
+  padding: 60px;
+
+  border:
+    1px solid
+    rgba(24, 23, 22, 0.08);
+
+  border-radius: 18px;
+
+  background:
+    rgba(255, 255, 255, 0.5);
+
+  box-shadow:
+    0 25px 60px
+    rgba(24, 23, 22, 0.05);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   PAPER
+   ========================================================= */
+
+.empty-paper {
+  width: 190px;
+  height: 270px;
+
+  flex-shrink: 0;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      white,
+      #f1ede5
+    );
+
+  border: 1px solid #e4ded3;
+
+  transform:
+    rotateY(-10deg)
+    rotateZ(2deg);
+
+  box-shadow:
+    20px 25px 45px
+    rgba(24, 23, 22, 0.14);
+}
+
+.empty-paper-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+.empty-paper-top div {
+  width: 80px;
+  height: 10px;
+
+  background: #292724;
+}
+
+.empty-paper-top span {
+  width: 23px;
+  height: 23px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #b79b63;
+
+  color: #927b4e;
+
+  font-size: 6px;
+  font-weight: 700;
+}
+
+.empty-paper-line {
+  width: 85%;
+  height: 4px;
+
+  margin-bottom: 6px;
+
+  border-radius: 5px;
+
+  background: #dedbd4;
+}
+
+.empty-paper-line.wide {
+  width: 100%;
+}
+
+.empty-paper-line.short {
+  width: 55%;
+}
+
+.empty-paper-line.medium {
+  width: 68%;
+}
+
+.empty-paper-section {
+  width: 35%;
+  height: 5px;
+
+  margin:
+    23px 0 10px;
+
+  background: #a1844b;
+}
+
+
+/* =========================================================
+   EMPTY CONTENT
+   ========================================================= */
+
+.empty-content {
+  max-width: 430px;
+}
+
+.empty-content > p:first-child {
+  color: #927b4e;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 15px;
+}
+
+.empty-content h2 {
+  margin: 0 0 15px;
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 43px;
+
+  line-height: 1;
+
+  font-weight: 500;
+
+  letter-spacing: -2px;
+}
+
+.empty-content > p:not(:first-child) {
+  color: #706a62;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+
+  margin-bottom: 25px;
+}
+
+.empty-create-button {
+  padding: 13px 17px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 800px) {
+  .dashboard-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .resume-empty-state {
+    flex-direction: column;
+
+    gap: 45px;
+
+    text-align: center;
+  }
+
+  .empty-content {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-navbar {
+    padding: 0 18px;
+  }
+
+  .dashboard-user-info {
+    display: none;
+  }
+
+  .dashboard-main {
+    padding:
+      50px 18px
+      80px;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 48px;
+  }
+
+  .dashboard-stats > div {
+    padding: 17px 12px;
+  }
+
+  .dashboard-stats strong {
+    font-size: 21px;
+  }
+
+  .resume-empty-state {
+    padding: 40px 20px;
+  }
+
+  .empty-content h2 {
+    font-size: 36px;
+  }
+}
